@@ -158,17 +158,7 @@ Use the trigger to switch between overhead and first-person modes. In overhead m
 
 ## Development and Feedback
 
-The editor is still under development, and compatibility testing is ongoing.
-
-| Target / Source Port | Status                                                    |
-| -------------------- | --------------------------------------------------------- |
-| Vanilla Doom         | Requires nodes to be built using an external node builder |
-| Vanilla Hexen        | Requires nodes to be built using an external node builder |
-| GZDoom               | Tested and working                                        |
-| Eternity Engine      | Not yet tested; feedback is welcome                       |
-| Chocolate Doom       | Not yet tested; feedback is welcome                       |
-| Crispy Doom          | Not yet tested; feedback is welcome                       |
-
+The editor is still under development.          
 If you encounter a compatibility issue, please [open an issue](https://github.com/Donitzo/wad-together/issues) with the `compatibility` label. You may also submit a pull request to update the compatibility table.
 
 For general bug reports, [open an issue](https://github.com/Donitzo/wad-together/issues) with the `bug` label. For feature requests, use the `feature-request` label. Use `enhancement` for general improvement suggestions.
